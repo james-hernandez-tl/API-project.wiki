@@ -1,0 +1,3 @@
+Welcome to the API-project wiki!
+
+Setting up the backend for my meet-up clone was a lot of fun, the hardest part about it was working with Postgres, when my end points would work locally but they would fail on render. Another big thing I took for it was to think of helper functions early and look ahead for potential ones. When first starting I kept thinking there wont be too many more end points that need this done, i'll just do this last one but by the end I coped the same line of code dozens of times. 
